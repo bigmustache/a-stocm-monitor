@@ -1,0 +1,12 @@
+{
+  "stocks": [
+    "000001",
+    "000002",
+    "600000",
+    "600036",
+    "601318"
+  ],
+  "qqbot_openid": "46B87E05243C6C7D528D90E1795E7624",
+  "price_change_threshold": 3.0,
+  "volume_ratio_threshold": 2.0
+}
